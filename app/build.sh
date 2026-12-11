@@ -14,5 +14,5 @@ $BT/d8 --min-api 24 --lib $JAR --output build/dex $(find build/classes -name '*.
 $BT/zipalign -f 4 build/unsigned.apk build/aligned.apk
 [ -f release.keystore ] || $JAVA_HOME/bin/keytool -genkeypair -keystore release.keystore -alias pizzadough \
   -keyalg RSA -keysize 2048 -validity 10000 -storepass pizzadough -keypass pizzadough -dname "CN=Pizza Dough" >/dev/null 2>&1
-$BT/apksigner sign --ks release.keystore --ks-pass pass:pizzadough --key-pass pass:pizzadough --out ../PizzaDough.apk build/aligned.apk
-$BT/apksigner verify ../PizzaDough.apk && echo "Built ../PizzaDough.apk"
+$BT/apksigner sign --ks release.keystore --ks-pass pass:pizzadough --key-pass pass:pizzadough --out ../Proof.apk build/aligned.apk
+$BT/apksigner verify ../Proof.apk && echo "Built ../Proof.apk"

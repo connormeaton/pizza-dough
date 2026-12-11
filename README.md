@@ -1,6 +1,6 @@
-# Pizza Dough
+# Proof
 
-A tiny Android app that scales a pizza dough recipe by number of pizzas.
+Proof is a tiny Android app that scales a pizza dough recipe by number of pizzas.
 
 - Base recipe: 500 g flour makes 3 pizzas, 65% hydration, 2.5% salt, 0.5% instant dry yeast.
 - Pick the number of pizzas with − / +; flour, water, salt and yeast update in grams.
@@ -8,7 +8,7 @@ A tiny Android app that scales a pizza dough recipe by number of pizzas.
 
 ## Build
 
-    ./app/build.sh      # writes PizzaDough.apk (needs the Android SDK build-tools 34 and JDK 17)
+    ./app/build.sh      # writes Proof.apk (needs the Android SDK build-tools 34 and JDK 17)
     node tests/app_test.js
 
 The whole app is one page, `app/assets/index.html`, shown in a minimal Android WebView wrapper.

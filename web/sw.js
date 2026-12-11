@@ -1,4 +1,4 @@
-// Offline support for the Pizza Dough web app.
+// Offline support for the Proof web app.
 // The page itself is fetched fresh when online (so plan edits show up right away)
 // and served from cache when offline. Fonts and icons are served from cache.
 const CACHE = "pizza-v1";
