@@ -1,4 +1,4 @@
-// Quick checks for the pizza dough page (run: node tests/app_test.js)
+// Quick checks for the Proof page (run: node tests/app_test.js)
 const fs = require("fs"), path = require("path");
 const html = fs.readFileSync(path.join(__dirname, "..", "app", "assets", "index.html"), "utf8");
 const js = html.split("<script>")[1].split("</script>")[0];
@@ -23,7 +23,7 @@ openSheet(); saveRatios(); check("saving unchanged ratios keeps exact flour (30 
 setPizzas(3); openSheet(); els.f_water.value = "70"; els.f_salt.value = "3"; saveRatios();
 check("custom 70% / 3% salt", JSON.stringify(rows()) === '["500","350","15","2.5"]' && els.sub.textContent === "70% hydration");
 openSheet(); els.f_yeast.value = ""; saveRatios(); check("blank field keeps the old value", rows()[3] === "2.5");
-check("settings are saved", JSON.parse(localStorage.d.pizzadough_v1).ratios.water === 70);
+check("settings are saved", JSON.parse(localStorage.d.proof_v1).ratios.water === 70);
 resetRatios(); closeSheet(); check("reset restores 65%", els.sub.textContent === "65% hydration" && rows()[1] === "325");
 check("back button closes the sheet", (openSheet(), handleBack()) === true && !els.sheet.classList.contains("open"));
 `);

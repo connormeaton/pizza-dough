@@ -110,7 +110,9 @@
 <script>
 // Base recipe: 500 g flour makes 3 pizzas, 65% hydration.
 const DEFAULTS = { flourPerPizza: 500 / 3, water: 65, salt: 2.5, yeast: 0.5 };
-const KEY = "pizzadough_v1";
+const KEY = "proof_v1";
+// carry over settings saved under the app's old name
+if (!localStorage.getItem(KEY) && localStorage.getItem("pizzadough_v1")) localStorage.setItem(KEY, localStorage.getItem("pizzadough_v1"));
 const MIN = 1, MAX = 30;
 
 const saved = JSON.parse(localStorage.getItem(KEY) || "null") || {};
